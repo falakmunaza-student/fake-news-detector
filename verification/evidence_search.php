@@ -63,8 +63,3 @@ function findEvidence($claim) {
     return ['ok' => true, 'error' => null, 'results' => $results];
 }
 
-// Temporary test (delete later)
-echo '<pre>';
-print_r(findEvidence("The moon landing was faked"));
-print_r(findEvidence("Some made up claim zzzqqq 12345"));
-echo '</pre>';
